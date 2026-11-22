@@ -169,30 +169,6 @@
             });
         });
 
-        // --- 6. PREMIUM PRELOADER ---
-        window.addEventListener('load', () => {
-            const bootScreen = document.getElementById('boot-screen');
-            const loaderText = document.getElementById('loader-text');
-            const loaderBar = document.getElementById('loader-bar');
-            if(!bootScreen || !loaderText || !loaderBar) return;
-            
-            let progress = 0;
-            const interval = setInterval(() => {
-                progress += Math.floor(Math.random() * 20) + 10;
-                if(progress >= 100) {
-                    progress = 100;
-                    clearInterval(interval);
-                    setTimeout(() => {
-                        bootScreen.style.opacity = '0';
-                        bootScreen.style.transform = 'translateY(-30px)';
-                        setTimeout(() => bootScreen.style.display = 'none', 600);
-                    }, 250);
-                }
-                loaderText.innerText = progress + '%';
-                loaderBar.style.width = progress + '%';
-            }, 50);
-        });
-
         // --- 5. 3D TILT EFFECT (APPLE TV STYLE) ---
         const tiltElements = document.querySelectorAll('.project-card, .stat-item, .award-card, .cert-item');
         
@@ -343,6 +319,7 @@
                 nav_about: "Hakkımda",
                 nav_experience: "Deneyim",
                 nav_projects: "Projeler",
+                nav_awards: "Ödüller",
                 nav_contact: "İletişim",
                 nav_education: "Eğitim",
                 hero_title: "Mert Kutlukaya",
@@ -436,6 +413,7 @@
                 nav_about: "About",
                 nav_experience: "Experience",
                 nav_projects: "Projects",
+                nav_awards: "Awards",
                 nav_contact: "Contact",
                 nav_education: "Education",
                 hero_title: "Mert Kutlukaya",
