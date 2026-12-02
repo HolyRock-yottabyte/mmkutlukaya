@@ -420,6 +420,17 @@
             margin-bottom: 1rem;
         }
 
+        .timeline-link {
+            color: var(--accent-text);
+            text-decoration: none;
+            transition: opacity 0.2s ease, text-decoration 0.2s ease;
+        }
+
+        .timeline-link:hover {
+            text-decoration: underline;
+            opacity: 0.9;
+        }
+
         .project-filters {
             display: flex;
             gap: 1rem;

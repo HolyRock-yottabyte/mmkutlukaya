@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mmkutlukaya-v10';
+const CACHE_NAME = 'mmkutlukaya-v12';
 const urlsToCache = [
   '/',
   '/index.html',
